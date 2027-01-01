@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="kaa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="GRAND HOSTEL"><meta name="theme-color" content="#070d1a"><meta name="format-detection" content="telephone=no"><link rel="apple-touch-icon" href="data:image/png;base64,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"><title>GRAND HOSTEL — Регистрация</title>
+<meta name="claude:search" content="Hostel management dashboard: register guests into 16 rooms, take cash or Click payments, sell water, record expenses, cancel cash receipts and close day or night shifts with a printed summary. Dark gold look with eight rooms on each side of the registration form. Data stays in the browser.">
+<style>
+:root{--bg:#070d1a;--navy:#0d172b;--navy2:#14223d;--gold:#d9ad55;--gold2:#f6dc9a;--ink:#e9eef7;--mut:#94a3bb;--line:rgba(217,173,85,.2);--glass:rgba(255,255,255,.045)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;color:var(--ink);font:16px/1.45 'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;background:radial-gradient(900px 420px at 50% -80px,rgba(217,173,85,.22),transparent 70%),radial-gradient(700px 500px at 100% 100%,rgba(40,70,140,.25),transparent 70%),var(--bg);min-height:100vh}
+header{position:relative;padding:16px 16px 14px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(20,34,61,.9),rgba(10,17,32,.55));backdrop-filter:blur(8px)}
+.hwrap{max-width:850px;margin:0 auto;display:flex;justify-content:center}
+.brand{text-align:center}
+header h1{margin:0;font-size:clamp(30px,8vw,46px);font-weight:800;letter-spacing:3px;line-height:1.05;background:linear-gradient(180deg,#fff6dc 0%,#f6dc9a 30%,#d9ad55 62%,#a97a2c 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 16px rgba(217,173,85,.45))}
+header p{margin:7px 0 0;color:var(--gold);font-size:11.5px;letter-spacing:2.6px;opacity:.9}
+.clock{position:absolute;top:8px;right:10px;text-align:right;padding:4px 11px;border-radius:11px;background:rgba(217,173,85,.1);border:1px solid rgba(217,173,85,.32)}
+#clockTime{font-size:17px;font-weight:700;letter-spacing:1px;font-variant-numeric:tabular-nums;color:var(--gold2);line-height:1.15}
+#clockDate{font-size:10px;color:var(--mut);margin-top:1px;text-transform:capitalize}
+
+.fsbtn{display:none;position:absolute;top:8px;left:10px;padding:5px 11px;border-radius:11px;font-size:17px;line-height:1.2;background:rgba(217,173,85,.1);color:var(--gold2);border:1px solid rgba(217,173,85,.32);box-shadow:none}
+@media(min-width:700px){.fsbtn{display:block}}
+.tab.adminbtn{margin-left:auto;border-color:rgba(217,173,85,.55);color:var(--gold2)}
+body{padding-bottom:env(safe-area-inset-bottom)}
+input,select,textarea{font-size:16px}
+#shiftBadge{font-size:16px;font-weight:700;color:var(--gold2);letter-spacing:.4px}
+main{max-width:1240px;margin:18px auto;padding:0 12px}
+.regLayout{display:grid;grid-template-columns:170px minmax(0,1fr) 170px;gap:14px;align-items:start}
+.roomCol{display:grid;gap:10px;position:sticky;top:10px}
+.regCard{margin-bottom:0}
+.roomCol .room-tile{min-height:74px;padding:9px 6px;cursor:pointer;transition:transform .1s}
+.roomCol .room-tile.busy{cursor:pointer}
+.roomCol .room-tile b{font-size:17px}
+.roomCol .room-tile small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.room-tile.sel{outline:2px solid var(--gold2);outline-offset:1px}
+.panel:not(#reg){max-width:850px;margin-left:auto;margin-right:auto}
+.ovl{position:fixed;inset:0;z-index:70;background:rgba(3,8,18,.8);display:flex;align-items:center;justify-content:center;padding:14px}
+.ovlBox{background:linear-gradient(160deg,#16253f,#0d172b);border:1px solid var(--line);border-radius:18px;padding:20px;max-width:420px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+@media(max-width:980px){.regLayout{grid-template-columns:1fr}#roomsL{order:1}#roomsR{order:2}.regCard{order:3}.roomCol{grid-template-columns:repeat(4,minmax(0,1fr));position:static}.roomCol .room-tile b{font-size:14px}}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+button,.tab{border:0;border-radius:12px;padding:12px 16px;font:700 14px/1.2 inherit;font-family:inherit;cursor:pointer;color:#1a1305;background:linear-gradient(180deg,#f2d28a,#d9ad55 60%,#b98a35);box-shadow:0 4px 14px rgba(217,173,85,.22);transition:transform .12s,filter .12s}
+button:active{transform:scale(.97)}button:hover{filter:brightness(1.07)}
+.tab{background:var(--glass);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.tab.shiftbtn{background:linear-gradient(180deg,#f0615b,#c53030);color:#fff;border-color:transparent;box-shadow:0 4px 14px rgba(220,60,60,.28)}
+.tab.active{background:linear-gradient(180deg,#f2d28a,#d9ad55 60%,#b98a35);color:#1a1305;border-color:transparent;box-shadow:0 4px 16px rgba(217,173,85,.35)}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 10px 32px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+h2{font-size:18px;margin:0 0 14px;color:var(--gold2);letter-spacing:.4px;display:flex;align-items:center;gap:9px}
+h2::before{content:"";width:4px;height:18px;border-radius:3px;background:linear-gradient(180deg,var(--gold2),var(--gold))}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+label{display:block;font-size:12.5px;font-weight:700;color:var(--mut);letter-spacing:.3px}
+input,select,textarea{width:100%;margin-top:6px;padding:12px 13px;border:1px solid #2a3b58;border-radius:11px;font:16px inherit;font-family:inherit;color:#fff;background:#0b1527;outline:none;transition:border .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,173,85,.2)}
+input[readonly]{opacity:.75}
+input::placeholder{color:#5d6d88}
+.full{grid-column:1/-1}
+.primary{background:linear-gradient(180deg,#34d58a,#16a05f);color:#04170e;box-shadow:0 4px 14px rgba(34,197,94,.28)}
+.secondary{background:linear-gradient(180deg,#3a4a66,#2a3850);color:#e9eef7;box-shadow:none;border:1px solid #3d4f6e}
+.danger{background:linear-gradient(180deg,#f0615b,#c53030);color:#fff;box-shadow:0 4px 14px rgba(220,60,60,.28)}
+.note{font-size:13px;color:var(--mut);line-height:1.5}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:linear-gradient(160deg,rgba(217,173,85,.12),rgba(255,255,255,.03));border:1px solid var(--line);padding:13px;border-radius:14px;font-size:12.5px;color:var(--mut)}
+.stat b{display:block;font-size:20px;margin-top:6px;color:var(--gold2);font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:.8px}
+td,th{text-align:left;padding:10px 7px;border-bottom:1px solid rgba(255,255,255,.08)}
+tbody tr:hover{background:rgba(217,173,85,.06)}
+.scroll{overflow:auto;border-radius:12px}
+.hidden{display:none!important}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+.room-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.room-tile{border-radius:15px;padding:13px 8px;text-align:center;min-height:90px;border:1px solid rgba(52,213,138,.55);background:linear-gradient(160deg,rgba(52,213,138,.2),rgba(52,213,138,.05));color:#8ff0bd;box-shadow:0 0 18px rgba(52,213,138,.12)}
+.room-tile.busy{border-color:rgba(240,97,91,.65);background:linear-gradient(160deg,rgba(240,97,91,.25),rgba(240,97,91,.06));color:#ffb1ab;box-shadow:0 0 18px rgba(240,97,91,.18)}
+.room-tile b{display:block;font-size:20px}
+.room-tile small{display:block;margin-top:5px;font-size:11px;opacity:.95}
+@media(max-width:560px){#clockDate{display:none}header{padding-top:42px}.room-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.full{grid-column:auto}}
+#receipt{display:none;width:var(--rw,72mm);margin:0 auto;padding:2mm 0 3mm;font:var(--rf,10px)/1.25 'Courier New',monospace;color:#000;background:#fff}
+#receipt h2{display:block;text-align:center;margin:0 0 2px;font-size:15px;letter-spacing:1px}
+#receipt h2::before{display:none}
+#receipt .center{text-align:center}
+#receipt hr{border:0;border-top:1px dashed #000;margin:3px 0}
+#receipt .rline{display:flex;justify-content:space-between;gap:4px;margin:1px 0}
+#receipt #rAddress:empty{display:none}
+#receipt,#receipt *{color:#000!important;-webkit-text-fill-color:#000!important;background:none!important;text-shadow:none!important;filter:none!important}
+body.measuring #receipt{display:block;position:absolute;left:-9999px;top:0;visibility:hidden}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:80;background:rgba(10,20,40,.96);color:var(--gold2);border:1px solid var(--line);padding:11px 18px;border-radius:14px;font-weight:700;box-shadow:0 8px 28px rgba(0,0,0,.5)}
+#rcptModal{position:fixed;inset:0;z-index:60;background:rgba(3,8,18,.78);display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto}
+.rcptBox{max-height:100%;overflow:auto;text-align:center}
+.rcptPaper{background:#fff;width:310px;margin:0 auto 12px;padding:16px 14px;border-radius:6px;font:13px/1.45 'Courier New',monospace;text-align:left;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.rcptPaper,.rcptPaper *{color:#111!important;-webkit-text-fill-color:#111!important;background:none!important;text-shadow:none!important;filter:none!important}
+.rcptPaper{background:#fff!important}
+.rcptPaper h2{display:block;text-align:center;margin:0 0 4px;font-size:20px}
+.rcptPaper h2::before{display:none}
+.rcptPaper .center{text-align:center}
+.rcptPaper .rline{display:flex;justify-content:space-between;gap:8px}
+.rcptPaper hr{border:0;border-top:1px dashed #111;margin:8px 0}
+@media print{
+ #rcptModal,.toast{display:none!important}
+ html,body{margin:0!important;padding:0!important;background:#fff!important;height:auto!important;min-height:0!important;overflow:visible!important}
+ body>*:not(#receipt){display:none!important}
+ #receipt{display:block!important;position:static!important;visibility:visible!important;margin:0 auto}
+}
+</style>
+</head>
+<body>
+<header><button id="fsBtn" class="fsbtn" onclick="toggleFS()" title="Толық экран">⛶</button><div class="hwrap"><div class="brand"><div id="shiftBadge"></div></div><div class="clock"><div id="clockTime">--:--:--</div><div id="clockDate"></div></div></div></header>
+<main>
+<div class="tabs">
+ <button class="tab active" onclick="showTab('reg',this)">Регистрация</button>
+ <button class="tab" onclick="showTab('list',this)">Клиентлер</button>
+ <button class="tab" onclick="showTab('report',this)">Смена есабаты</button>
+  <button class="tab" onclick="showTab('water',this)">Су</button>
+ <button class="tab" onclick="showTab('expense',this)">Расход</button>
+ <button class="tab" onclick="showTab('cancel',this)">Отказ</button>
+ <button class="tab shiftbtn" onclick="closeShift()">Смена жабыў</button>
+ <button class="tab adminbtn" onclick="showAdmin(this)">🔐 Админ</button>
+</div>
+<section id="reg" class="panel">
+ <div class="regLayout"><div id="roomsL" class="roomCol"></div>
+ <div class="card regCard">
+  <h2>Жаңа клиентти регистрация қылыў</h2>
+  <p class="note" id="roomCount"></p>
+  <p id="draftNote" class="note" style="display:none;color:var(--gold2)">♻️ Алдынғы жазылып қалған мағлыўматлар қайта тикленди.</p>
+   <form id="bookingForm">
+   <div class="grid">
+    <label>1-клиенттиң аты-жөни *<input id="guest" required placeholder="Биринчи адамның аты-жөни"></label>
+    <label>2-клиенттиң аты-жөни<input id="guest2" placeholder="Екинши адамның аты-жөни"></label>
+    <label>Паспорт / ID *<input id="passport" required placeholder="Документ номери"></label>
+    <label>Бөлме номери *<select id="room" required><option value="">Бөлмени таңдаң</option><option value="1">1-бөлме</option><option value="2">2-бөлме</option><option value="3">3-бөлме</option><option value="4">4-бөлме</option><option value="5">5-бөлме</option><option value="6">6-бөлме</option><option value="7">7-бөлме</option><option value="8">8-бөлме</option><option value="9">9-бөлме</option><option value="10">10-бөлме</option><option value="11">11-бөлме</option><option value="12">12-бөлме</option><option value="13">13-бөлме</option><option value="14">14-бөлме</option><option value="15">15-бөлме</option><option value="16">16-бөлме</option></select></label>
+    <label>Кирген ўақыты (автомат, саат бойынша)<input id="checkin" type="datetime-local" required readonly></label>
+    <label>Мүддетти таңлаң *
+      <select id="duration" required>
+        <option value="60">1 саат</option>
+        <option value="90">1 саат 30 минут</option>
+        <option value="120">2 саат</option>
+        <option value="180">3 саат</option>
+        <option value="240">4 саат</option>
+        <option value="300">5 саат</option>
+        <option value="360">6 саат</option>
+        <option value="720">Ночь — 12 саат</option>
+        <option value="1080">День — 18 саат</option>
+      </select>
+    </label>
+    <label>Шығатуғын ўақыты *<input id="checkout" type="datetime-local" required readonly></label>
+    <label>Қалған ўақыт<input id="remaining" readonly value="—"></label>
+    <label>Төлем суммасы (мың сум) *<input id="amount" type="number" min="1" step="any" required placeholder="50 = 50 000 сум; 100 = 100 000 сум"></label>
+    <label>Төлем түри<select id="method" required><option value="">Төлем түрин таңдаң</option><option>Нақ пул</option><option>Click</option></select></label>
+    <label class="full">Қосымша ескертиў (мәжбүрий емес)<input id="memo" value="Тыныштық сақлаў керек. Тазалық өзімізге керек 👍" placeholder="Қосымша мағлыўмат (мәжбүрий емес)"></label>
+   </div>
+   <div class="actions"><button class="primary" type="submit">САҚЛАЎ ҲӘМ ЧЕК ШЫҒАРЫЎ</button><button type="reset" class="secondary">ТАЗАЛАЎ</button></div>
+  </form>
+  <div class="actions"><button type="button" class="secondary" onclick="enableAlerts()">Будильник ҳәм хабарламаларға рухсат бериў</button></div><p class="note" id="alarmStatus">Будильникти қосыў ушын рухсат бериң. Программа ашық турыўы керек.</p>
+  <p class="note">Төлемди мың сум менен жазың: 50 = 50 000 сум, 100 = 100 000 сум. * менен белгиленген барлық майданлар мәжбүрий. Биреўи бос болса, регистрация сақланбайды ҳәм чек басылмайды. Сақланғаннан кейин чек басыў терезеси дарҳал ашылады.</p>
+ </div>
+ <div id="roomsR" class="roomCol"></div></div>
+</section>
+<section id="list" class="panel hidden">
+ <div class="card"><h2>Регистрация қылынған клиентлер</h2><div class="scroll"><table><thead><tr><th>№</th><th>Клиент</th><th>Бөлме</th><th>Сумма</th><th>Уақыт</th></tr></thead><tbody id="rows"></tbody></table></div>
+ <div class="actions"><button class="secondary" onclick="exportCSV()">Excel/CSV жүклеў</button></div></div>
+</section>
+<section id="report" class="panel hidden">
+ <div class="card"><h2>Смена есабаты</h2><p class="note" id="reportInfo"></p><input id="reportDate" type="hidden">
+  <h2 style="margin-top:14px">Кирим</h2>
+  <div class="stats"><div class="stat">Регистрация саны<b id="count">0</b></div><div class="stat">Регистрация суммасы<b id="total">0</b></div><div class="stat">Су/товар сатыў<b id="salesTotal">0</b></div><div class="stat">Сатыў саны<b id="salesCount">0</b></div><div class="stat">Жалпы кирим<b id="grandTotal">0</b></div></div>
+  <h2 style="margin-top:18px">💵 Нақ пул</h2>
+  <div class="stats"><div class="stat">Нақ кирим<b id="cashTotal">0</b></div><div class="stat">Расход (нақ пулдан)<b id="expTotal">0</b></div><div class="stat">Нақ отказ<b id="cashRef">0</b></div><div class="stat">Кассада нақ пул<b id="cashNet">0</b></div></div>
+  <h2 style="margin-top:18px">📱 Click</h2>
+  <div class="stats"><div class="stat">Click кирим<b id="clickTotal">0</b></div><div class="stat">Click отказ<b id="clickRef">0</b></div><div class="stat">Click қалдығы<b id="clickNet">0</b></div></div>
+  <h2 style="margin-top:18px">Нәтийже</h2>
+  <div class="stats"><div class="stat">Расход саны<b id="expCount">0</b></div><div class="stat">Отказ саны<b id="cnlCount">0</b></div><div class="stat">Таза жәми<b id="netTotal">0</b></div></div></div>
+</section>
+<section id="admin" class="panel hidden">
+ <div class="card" id="adminLogin">
+  <h2>Админ панели</h2>
+  <p class="note">Бул бөлимге тек пароль менен кириледи.</p>
+  <label>Админ пароли<input id="adminPass" type="password" inputmode="numeric" placeholder="Паролди киргизиң"></label>
+  <div class="actions"><button onclick="unlockAdmin()">КИРИЎ</button></div>
+  <p id="adminError" class="note"></p>
+ </div>
+ <div class="card hidden" id="adminContent">
+  <h2>Админ панели</h2>
+  <div class="stats">
+   <div class="stat">Ҳәзирги сменада чек<b id="receiptCount">0</b></div>
+   <div class="stat">Смена: регистрация<b id="adminRegCount">0</b></div>
+   <div class="stat">Смена: төлем<b id="adminTotal">0</b></div>
+  </div>
+  <div class="actions"><button class="secondary" onclick="renderArchive()">Архивти жаңалаў</button><button class="danger" onclick="lockAdmin()">Шығыў</button></div>
+  <div class="stats" style="margin-top:14px">
+   <div class="stat">Смена: расход<b id="adminExpTotal">0</b></div>
+   <div class="stat">Смена: отказ<b id="adminCancelTotal">0</b></div>
+   <div class="stat">Смена: су/товар<b id="adminSalesTotal">0</b></div>
+   <div class="stat">Смена: таза қалдық<b id="adminNet">0</b></div>
+  </div>
+  <h2 style="margin-top:20px">Қоймаға товар қосыў (Су)</h2>
+  <div class="grid">
+   <label>Товар аты *<input id="productName" placeholder="Мысалы: Суў 0.5 л"></label>
+   <label>Баҳасы (сум) *<input id="productPrice" type="number" min="1" step="any" placeholder="5000"></label>
+   <label>Қоймаға саны *<input id="productQty" type="number" min="1" step="1" placeholder="24"></label>
+  </div>
+  <div class="actions"><button class="primary" onclick="addStock()">ТОВАРДЫ ҚОЙМАҒА ҚОСЫЎ</button></div>
+  <div class="scroll" style="margin-top:10px"><table><thead><tr><th>Товар</th><th>Баҳа</th><th>Қалдық</th></tr></thead><tbody id="stockRows"></tbody></table></div>
+  <h2 style="margin-top:20px">Смена архиви</h2>
+  <p class="note" id="curShift"></p>
+  <div class="scroll" style="margin-top:10px"><table><thead><tr><th>Смена</th><th>Ашылды</th><th>Жабылды</th><th>Чек №</th><th>Регистр.</th><th>Хостел</th><th>Су/товар</th><th>Расход</th><th>Нақ қалдық</th><th>Click</th><th>Таза</th><th></th></tr></thead><tbody id="shiftRows"></tbody></table></div>
+  <div id="shiftDetail"></div>
+  <h2 style="margin-top:20px">Расход архиви</h2>
+  <div class="scroll"><table><thead><tr><th>Уақыт</th><th>Не ушын</th><th>Сумма</th><th>Төлем</th><th></th></tr></thead><tbody id="adminExpRows"></tbody></table></div>
+  <h2 style="margin-top:20px">Отказлар архиви</h2>
+  <div class="scroll"><table><thead><tr><th>Уақыт</th><th>Чек №</th><th>Не/кім</th><th>Сумма</th><th>Себеп</th></tr></thead><tbody id="adminCancelRows"></tbody></table></div>
+  <h2 style="margin-top:22px">Баплаў</h2>
+  <div class="grid">
+   <label>Хостел адреси<input id="address" placeholder="Адресин жазың"></label>
+   <label>Телефон<input id="hotelPhone" placeholder="+998 ..."></label>
+   <label class="full" style="display:flex;gap:10px;align-items:center"><input id="previewChk" type="checkbox" style="width:auto;margin:0">Чекти экранда да көрсетиў (әдетте керек емес, принтерден автомат шығады)</label>
+   <label>Чек ени<select id="paper"><option value="58">58 мм термопринтер</option><option value="80">80 мм термопринтер</option></select></label>
+  </div>
+  <div class="actions"><button onclick="saveSettings()">БАПЛАЎДЫ САҚЛАЎ</button><button class="secondary" onclick="backup()">Резерв нусқасын алыў</button><button class="danger" onclick="clearAll()">БАРЛЫҚ МАҒЛЫЎМАТТЫ ӨШИРИЎ</button></div>
+  <p class="note">🖨️ <b>Чекти диалогсыз автомат басыў (компьютер):</b> принтерди Windows-та "по умолчанию" етип қойың, қағазын 80 мм етип таңдаң. Chrome ярлыгыны оң басып, "Свойства" → "Объект" жолының ақырына бос орын таслап <code>--kiosk-printing</code> қосың. Усы ярлык пенен ашсаңыз, регистрациядан кейин чек өзи шығады. Ярлыкты ашыўдан алдын Chrome-дың басқа терезелерин жабың.</p>
+  <p class="note">✅ Ҳәр әрекеттен кейин мағлыўмат автомат сақланады (екі орында). Электр өшип қалса да, қайта киргенде барлығы қайтып келеди.</p>
+  <p class="note">Мағлыўматлар Firebase-те сақланады. Браузердиң мағлыўматларын тазаламаң. Күн сайын резерв нусқа алып қойың. Чек басыў ушын термопринтерди қосып, басыў терезесинен сол принтерди таңдаң.</p>
+ </div>
+ <div class="card hidden" id="archiveCard">
+  <h2>Чеклер архиви</h2><div class="scroll"><table><thead><tr><th>Чек №</th><th>Клиентлер</th><th>Бөлме</th><th>Сумма</th><th>Ўақыт</th><th>Смена</th><th></th></tr></thead><tbody id="archiveRows"></tbody></table></div>
+  <div class="actions"><button class="secondary" onclick="exportCSV()">Архивти Excel/CSV қылып жүклеў</button></div>
+ </div>
+</section>
+
+<section id="water" class="panel hidden">
+ <div class="card">
+  <h2>Су</h2>
+  <p class="note">Админ товар атын, баҳасын ҳәм қоймадағы санын киргизеди. Сатылғанда саны автомат азаяды.</p>
+  <div>
+   <h2>Товар сатыў</h2>
+   <div class="grid">
+    <label>Қайсы бөлмеге *<select id="saleRoom"><option value="">Бөлмени таңдаң</option><option value="1">1-бөлме</option><option value="2">2-бөлме</option><option value="3">3-бөлме</option><option value="4">4-бөлме</option><option value="5">5-бөлме</option><option value="6">6-бөлме</option><option value="7">7-бөлме</option><option value="8">8-бөлме</option><option value="9">9-бөлме</option><option value="10">10-бөлме</option><option value="11">11-бөлме</option><option value="12">12-бөлме</option><option value="13">13-бөлме</option><option value="14">14-бөлме</option><option value="15">15-бөлме</option><option value="16">16-бөлме</option></select></label>
+    <label>Товар *<select id="saleProduct"><option value="">Товарды таңдаң</option></select></label>
+    <label>Саны *<input id="saleQty" type="number" min="1" step="1" value="1"></label>
+    <label>Төлем түри *<select id="saleMethod"><option>Нақ пул</option><option>Click</option></select></label>
+   </div>
+   <div class="actions"><button class="primary" onclick="sellProduct()">САТЫЎДЫ САҚЛАЎ</button></div>
+   <h2 style="margin-top:18px">Сатылған товарлар архиви</h2>
+   <div class="scroll"><table><thead><tr><th>Товар</th><th>Бөлме</th><th>Саны</th><th>Сумма</th><th>Төлем</th><th>Ўақыт</th></tr></thead><tbody id="salesRows"></tbody></table></div>
+  </div>
+ </div>
+</section>
+<section id="cancel" class="panel hidden">
+ <div class="card">
+  <h2>Отказ</h2>
+  <p class="note">Чек номерин жазың, чектиң мәлимети өзи шығады. Отказ сол чек бойынша басланады. Номер табылмаса, отказ етилмейди. Себепке қәлеген затты жазыўға болады. <b>Отказ тек нақ пул менен төленген чекке жасалады, Click чекке отказ жоқ.</b></p>
+  <div class="grid">
+   <label>Чек номери *<input id="cancelNo" inputmode="numeric" placeholder="Мысалы: 001" autocomplete="off"></label>
+   <label id="cancelShiftWrap" class="hidden">Смена (админ)<select id="cancelShift"></select></label>
+   <label class="full">Отказ себеби<input id="cancelReason" placeholder="Мысалы: клиент бас тартты" autocomplete="off"></label>
+  </div>
+  <div id="cancelInfo"></div>
+  <div class="actions"><button class="danger" onclick="doCancel()">ОТКАЗДЫ БАСЛАЎ</button></div>
+  <h2 style="margin-top:18px">Ҳәзирги смена отказлары</h2>
+  <div class="scroll"><table><thead><tr><th>Уақыт</th><th>Чек №</th><th>Не/кім</th><th>Сумма</th><th>Себеп</th></tr></thead><tbody id="cancelRows"></tbody></table></div>
+ </div>
+</section>
+<section id="expense" class="panel hidden">
+ <div class="card">
+  <h2>Расход</h2>
+  <p class="note">Хостелге кеткен ҳәр шығынды жазың. Сақланған расходты тек админ өшире алады.</p>
+  <div class="grid">
+   <label>Не ушын кетти? *<input id="expName" placeholder="Мысалы: суў, тазалық, жумыс ҳақы" autocomplete="off"></label>
+   <label>Ким алды / ким жасады? *<input id="expWho" list="whoList" placeholder="Мысалы: Али (оператор)" autocomplete="off"><datalist id="whoList"></datalist></label>
+   <label>Сумма (мың сум) *<input id="expAmount" type="number" min="1" step="any" placeholder="20 = 20 000 сум"></label>
+   <label>Төлем түри (расход тек нақ пулдан)<input id="expMethod" value="Нақ пул" readonly></label>
+  </div>
+  <div class="actions"><button class="primary" onclick="addExpense()">РАСХОДТЫ САҚЛАЎ</button></div>
+  <h2 style="margin-top:18px">Ҳәзирги смена расходлары</h2>
+  <div class="stats"><div class="stat">Расход саны<b id="expShiftCount">0</b></div><div class="stat">Жәми расход<b id="expShiftTotal">0</b></div></div>
+  <div class="scroll" style="margin-top:10px"><table><thead><tr><th>Уақыт</th><th>Не ушын</th><th>Сумма</th><th>Төлем</th><th></th></tr></thead><tbody id="expRows"></tbody></table></div>
+ </div>
+</section>
+</main>
+<div id="receipt">
+ <h2>GRAND HOSTEL</h2><div class="center" id="rAddress"></div>
+ <div class="center">Телефон: <span id="rPhone">+998 91 3751907</span></div>
+ <hr><div class="center"><b id="rTitle">ТӨЛЕМ ЧЕГИ</b></div>
+ <div class="rline"><span>Чек №:</span><b id="rNo"></b></div>
+ <div class="rline"><span>Сана:</span><span id="rDate"></span></div><hr>
+ <div id="rRegBlock"><div>Клиент: <b id="rGuest"></b></div><div id="rG2Row">Клиент 2: <span id="rGuest2"></span></div>
+ <div>Бөлме: <b id="rRoom"></b></div><div>Кириў: <span id="rIn"></span></div>
+ <div>Шығыў: <b id="rOut"></b></div><div>Мүддет: <span id="rDuration"></span></div><div>Қалды: <b id="rLeft"></b></div></div>
+ <div id="rSaleBlock" style="display:none"><div>Бөлме: <b id="rSRoom"></b></div><div>Товар: <b id="rSName"></b></div>
+ <div class="rline"><span>Саны:</span><b id="rSQty"></b></div><div class="rline"><span>Баҳасы:</span><span id="rSPrice"></span></div></div>
+ <div id="rCancelBlock" style="display:none"><div>Түри: <b id="rCType"></b></div><div>Аты/товар: <b id="rCName"></b></div><div>Бөлме: <b id="rCRoom"></b></div><div>Себеп: <span id="rCReason"></span></div></div>
+ <hr>
+ <div class="rline"><span>Төлем түри:</span><span id="rMethod"></span></div>
+ <div class="rline"><b id="rAmtLbl">ТӨЛЕНГЕН:</b><b id="rAmount"></b></div>
+ <div style="display:none">Қабыллаған: <span id="rStaff"></span></div>
+ <div id="rMemoRow" class="center" style="display:none"><hr><span id="rMemo"></span></div>
+ <hr><div class="center">Рахмет!</div>
+</div>
+<script>
+(function(){
+ try{void window.localStorage}catch(e){const m={};Object.defineProperty(window,'localStorage',{value:{getItem:k=>k in m?m[k]:null,setItem:(k,v)=>{m[k]=String(v)},removeItem:k=>{delete m[k]},clear:()=>{for(const k in m)delete m[k]}}})}
+ try{const P=Storage.prototype,g=P.getItem,st=P.setItem,r=P.removeItem;
+  P.getItem=function(k){try{return g.call(this,k)}catch(e){return null}};
+  P.setItem=function(k,v){try{st.call(this,k,v)}catch(e){}};
+  P.removeItem=function(k){try{r.call(this,k)}catch(e){}};}catch(e){}
+})();
+function _ovl(inner){const m=document.createElement('div');m.className='ovl';m.style.zIndex=90;m.innerHTML='<div class="ovlBox">'+inner+'</div>';document.body.appendChild(m);return m}
+function _esc(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+window.alert=function(msg){const t=document.createElement('div');t.className='toast';t.style.cssText='white-space:pre-line;max-width:92vw;text-align:center;cursor:pointer;bottom:70px';t.textContent=String(msg);t.onclick=()=>t.remove();document.body.appendChild(t);setTimeout(()=>t.remove(),4800)};
+function uiConfirm(msg){return new Promise(res=>{const m=_ovl('<p style="white-space:pre-line;margin:0 0 14px">'+_esc(msg)+'</p><div class="actions" style="margin-top:0"><button class="primary" id="_cy">Иә</button><button class="secondary" id="_cn">Жоқ</button></div>');
+ m.querySelector('#_cy').onclick=()=>{m.remove();res(true)};m.querySelector('#_cn').onclick=()=>{m.remove();res(false)}})}
+function uiPrompt(msg){return new Promise(res=>{const m=_ovl('<p style="margin:0 0 10px">'+_esc(msg)+'</p><input id="_pi" autocomplete="off"><div class="actions"><button class="primary" id="_py">ОК</button><button class="secondary" id="_pn">Бийкар</button></div>');
+ const i=m.querySelector('#_pi');i.focus();i.onkeydown=e=>{if(e.key==='Enter')m.querySelector('#_py').click()};
+ m.querySelector('#_py').onclick=()=>{const v=i.value;m.remove();res(v)};m.querySelector('#_pn').onclick=()=>{m.remove();res(null)}})}
+</script>
+<script>
+const GH_KEYS=['gh_records','gh_settings','gh_alarmed','gh_receipt_counter','gh_products','gh_sales','gh_expenses','gh_shift_archives','gh_current_shift','gh_cancellations','gh_shift_type'];
+/* ---- екінші көшірме: IndexedDB (электр өшсе/localStorage бұзылса қайтарады) ---- */
+let _dbp=null;
+function idb(){return _dbp||(_dbp=new Promise((res,rej)=>{try{const r=indexedDB.open('gh_mirror',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}))}
+function idbPut(k,v){idb().then(db=>{db.transaction('kv','readwrite').objectStore('kv').put(v,k)}).catch(()=>{})}
+function idbAll(){return idb().then(db=>new Promise((res,rej)=>{const out={},tx=db.transaction('kv'),st=tx.objectStore('kv'),rq=st.openCursor();rq.onsuccess=()=>{const c=rq.result;if(c){out[c.key]=c.value;c.continue()}else res(out)};rq.onerror=()=>rej(rq.error)}))}
+(function(){const o=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){o.call(this,k,v);if(this===window.localStorage&&GH_KEYS.includes(k))idbPut(k,String(v))}})();
+try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
+(async function(){
+ try{
+  const all=await idbAll();let restored=0;
+  GH_KEYS.forEach(k=>{if(localStorage.getItem(k)===null&&all[k]!=null){localStorage.setItem(k,all[k]);restored++}});
+  if(restored&&!sessionStorage.getItem('gh_restored')){sessionStorage.setItem('gh_restored','1');location.reload();return}
+  GH_KEYS.forEach(k=>{const v=localStorage.getItem(k);if(v!==null&&all[k]!==v)idbPut(k,v)});
+ }catch(e){}
+})();
+const $=id=>document.getElementById(id);
+let records=JSON.parse(localStorage.getItem('gh_records')||'[]');
+let settings=JSON.parse(localStorage.getItem('gh_settings')||'{}');
+let alarmed=JSON.parse(localStorage.getItem('gh_alarmed')||'[]');
+let receiptCounter=Number(localStorage.getItem('gh_receipt_counter')||'0');
+let products=JSON.parse(localStorage.getItem('gh_products')||'[]');
+let sales=JSON.parse(localStorage.getItem('gh_sales')||'[]');
+let expenses=JSON.parse(localStorage.getItem('gh_expenses')||'[]');
+let cancellations=JSON.parse(localStorage.getItem('gh_cancellations')||'[]');
+let shiftType=localStorage.getItem('gh_shift_type')||((h)=>h>=8&&h<20?'day':'night')(new Date().getHours());
+localStorage.setItem('gh_shift_type',shiftType);
+let waterUnlocked=true;
+let shiftArchives=JSON.parse(localStorage.getItem('gh_shift_archives')||'[]');
+let currentShiftId=localStorage.getItem('gh_current_shift')||('SHIFT-'+Date.now());
+localStorage.setItem('gh_current_shift',currentShiftId);
+let adminUnlocked=false;
+function breakdown(id){
+ const A=records.filter(r=>r.shiftId===id),B=sales.filter(r=>r.shiftId===id),E=expenses.filter(r=>r.shiftId===id),C=cancellations.filter(r=>r.shiftId===id);
+ const sm=l=>l.reduce((n,r)=>n+Number(r.amount||0),0),ck=r=>r.method==='Click',inc=[...A,...B];
+ const cashIn=sm(inc.filter(r=>!ck(r))),clickIn=sm(inc.filter(ck)),exp=sm(E),cashRef=sm(C.filter(r=>!ck(r))),clickRef=sm(C.filter(ck));
+ return {regCount:A.length,regTotal:sm(A),salesTotal:sm(B),salesCount:B.length,cashIn,clickIn,total:cashIn+clickIn,exp,expCount:E.length,cashRef,clickRef,refund:cashRef+clickRef,cnlCount:C.length,
+  cashNet:cashIn-exp-cashRef,clickNet:clickIn-clickRef,net:cashIn+clickIn-exp-cashRef-clickRef};
+}
+function bdTable(b){
+ const r=(l,v,bold)=>'<tr><th>'+l+'</th><td>'+(bold?'<b>':'')+money(v)+(bold?'</b>':'')+'</td></tr>';
+ return '<div class="scroll"><table><tbody>'+r('Нақ пул кирим',b.cashIn)+r('Click кирим',b.clickIn)+r('Жалпы кирим',b.total)+r('Расход (нақ пулдан)',-b.exp)+r('Отказ (қайтарылған)',-b.refund)+r('Кассада нақ пул болыўы керек',b.cashNet,1)+r('Click қалдығы',b.clickNet,1)+r('Таза жәми',b.net,1)+'</tbody></table></div>';
+}
+function shiftNums(id){return [...records,...sales].filter(r=>r.shiftId===id).map(r=>parseInt(r.receiptNo,10)||0)}
+function nextReceiptNo(){const n=Math.max(0,...shiftNums(currentShiftId))+1;return String(n).padStart(3,'0')}
+function shiftTypeLabel(t){return t==='night'?'🌙 Ночь':'☀️ День'}
+function shiftIcon(t){return t==='night'?' 🌙':t==='day'?' ☀️':''}
+function shiftLabelOf(id){const i=shiftArchives.findIndex(x=>x.id===id);return i>=0?'№'+(i+1)+shiftIcon(shiftArchives[i].type):(id===currentShiftId?'Ҳәзирги'+shiftIcon(shiftType):'—')}
+function renderShiftBadge(){const el=$('shiftBadge');if(!el)return;const t=Number(String(currentShiftId).split('-')[1]);el.textContent=shiftTypeLabel(shiftType)+' смена · ашылды '+(t?new Date(t).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'—')}
+function rcptRange(x){
+ let n=shiftNums(x.id).filter(v=>v>0);
+ if(!n.length)n=[...(x.regs||[]),...(x.salesList||[])].map(r=>parseInt(r.receiptNo,10)||0).filter(v=>v>0);
+ if(!n.length)return '—';
+ const p=v=>String(v).padStart(3,'0'),lo=Math.min(...n),hi=Math.max(...n);
+ return lo===hi?p(lo):p(lo)+'–'+p(hi);
+}
+function localInputValue(d){const z=new Date(d.getTime()-d.getTimezoneOffset()*60000);return z.toISOString().slice(0,16)}
+function niceDate(v){return v?new Date(v).toLocaleString('ru-RU'):'—'}
+const now=new Date();
+$('checkin').value=localInputValue(now);$('reportDate').value=localInputValue(now).slice(0,10);
+function calcCheckout(){if(!$('checkin').value)return;const start=new Date($('checkin').value);const end=new Date(start.getTime()+Number($('duration').value)*60000);$('checkout').value=localInputValue(end);updateRemaining()}
+function updateRemaining(){if(!$('checkout').value){$('remaining').value='—';return}const ms=new Date($('checkout').value)-new Date();if(ms<=0){$('remaining').value='Мүддет тамам болды';return}const h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000);$('remaining').value=(h?h+' саат ':'')+m+' минут қалды'}
+function tickCheckin(){$('checkin').value=localInputValue(new Date());calcCheckout()}
+$('checkin').addEventListener('change',calcCheckout);$('duration').addEventListener('change',calcCheckout);tickCheckin();setInterval(tickCheckin,1000);setInterval(updateRemaining,30000);setInterval(checkAlarms,15000);
+function showTab(id,btn){document.querySelectorAll('.panel').forEach(x=>x.classList.add('hidden'));$(id).classList.remove('hidden');document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));btn.classList.add('active');if(id==='list')renderRows();if(id==='report')renderReport();if(id==='reg')renderRooms();if(id==='water')renderWater();if(id==='expense')renderExpenses();if(id==='cancel'){renderCancelList();fillCancelShifts()}}
+function save(){localStorage.setItem('gh_records',JSON.stringify(records))}
+function money(n){return Number(n||0).toLocaleString('ru-RU')+' сум'}
+$('bookingForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  tickCheckin();
+  const room=$('room').value.trim();
+  const start=new Date($('checkin').value);
+  const end=new Date($('checkout').value);
+  if(!room||!$('guest').value.trim()||!$('passport').value.trim()||!$('amount').value||!$('method').value){
+    alert('Барлық мәжбүрий мағлыўматларды толтырың. Регистрация орынланбады.');return;
+  }
+  if(!Number.isFinite(start.getTime())||!Number.isFinite(end.getTime())||end<=start){
+    alert('Кирген ҳәм шығатуғын ўақытты дурыс толтырың.');return;
+  }
+  if(Number($('amount').value)<=0){alert('Төлем суммасы 0 ден үлкен болыўы керек.');return}
+  const cur=records.find(r=>!r.cancelled&&!r.left&&String(r.room)===room&&new Date(r.in).getTime()<=Date.now()&&new Date(r.out).getTime()>Date.now());
+  if(cur){
+   if(!await uiConfirm(room+'-бөлмеде '+cur.guest+' (чек '+(cur.receiptNo||'—')+') көрсетилген. Ол шығып кетти деп белгиленип, жаңа клиент қосылсын ба?'))return;
+   cur.left=true;cur.leftAt=new Date().toISOString();
+  }
+  const rec={id:'GH-'+Date.now(),receiptNo:nextReceiptNo(),shiftId:currentShiftId,guest:$('guest').value.trim(),guest2:$('guest2').value.trim(),passport:$('passport').value.trim(),room,in:$('checkin').value,out:$('checkout').value,amount:Number($('amount').value)*1000,method:$('method').value,memo:$('memo').value.trim(),created:new Date().toLocaleString()};
+  rec.durationLabel=$('duration').selectedOptions[0].text;
+  records.push(rec);save();clearDraft();renderRooms();if(adminUnlocked)renderAdmin();
+  fillReceipt(rec);
+  printNow();
+  setTimeout(()=>{const g=$('guest');if(g&&g.offsetParent)g.focus()},60);
+  $('bookingForm').reset();
+  const now=new Date();$('checkin').value=localInputValue(now);calcCheckout();
+});
+function fillReceipt(r){$('rCancelBlock').style.display='none';$('rAmtLbl').textContent='ТӨЛЕНГЕН:';$('rTitle').textContent='ТӨЛЕМ ЧЕГИ';$('rRegBlock').style.display='block';$('rSaleBlock').style.display='none';$('rAddress').textContent=settings.address||'';$('rNo').textContent=r.receiptNo||'001';$('rDate').textContent=r.created;$('rGuest').textContent=r.guest;$('rGuest2').textContent=r.guest2||'—';$('rRoom').textContent=r.room;$('rIn').textContent=niceDate(r.in);$('rOut').textContent=niceDate(r.out);$('rDuration').textContent=r.durationLabel||'—';$('rMethod').textContent=r.method;$('rAmount').textContent=money(r.amount);$('rStaff').textContent=r.staff||'—'}
+
+function saveCancellations(){localStorage.setItem('gh_cancellations',JSON.stringify(cancellations))}
+function normNo(v){const n=String(v||'').replace(/\D/g,'');return n?n.padStart(3,'0'):''}
+function fillCancelShifts(){
+ const w=$('cancelShiftWrap'),sel=$('cancelShift');if(!w||!sel)return;
+ w.classList.toggle('hidden',!adminUnlocked);if(!adminUnlocked){sel.innerHTML='';return}
+ const keep=sel.value;
+ sel.innerHTML='<option value="'+esc(currentShiftId)+'">Ҳәзирги смена</option>'+shiftArchives.slice().reverse().map(x=>'<option value="'+esc(x.id)+'">'+shiftLabelOf(x.id)+' · '+esc(shiftOpenedAt(x))+'</option>').join('');
+ if(keep&&[...sel.options].some(o=>o.value===keep))sel.value=keep;
+}
+function lookupReceipt(){
+ const no=normNo($('cancelNo').value),sid=(adminUnlocked&&$('cancelShift')&&$('cancelShift').value)||currentShiftId;
+ if(!no)return {no:'',sid};
+ const r=records.find(v=>v.receiptNo===no&&v.shiftId===sid),x=sales.find(v=>v.receiptNo===no&&v.shiftId===sid);
+ const other=!r&&!x&&(records.some(v=>v.receiptNo===no)||sales.some(v=>v.receiptNo===no));
+ return {no,sid,kind:r?'reg':'sale',it:r||x,other};
+}
+function receiptInfoHtml(L){
+ const r=L.kind==='reg'?L.it:null,x=L.kind==='sale'?L.it:null;
+ const who=r?(r.guest+(r.guest2?' / '+r.guest2:'')):(x.name+' × '+x.qty);
+ return '<div class="scroll" style="margin-top:12px"><table><tbody>'
+  +'<tr><th>Чек №</th><td><b>'+esc(L.no)+'</b> · '+esc(shiftLabelOf(L.sid))+' смена</td></tr><tr><th>Түри</th><td>'+(r?'Регистрация':'Суў сатыў')+'</td></tr>'
+  +'<tr><th>Кім / товар</th><td>'+esc(who)+'</td></tr><tr><th>Бөлме</th><td>'+esc(L.it.room)+'</td></tr>'
+  +'<tr><th>Сумма</th><td><b>'+money(L.it.amount)+'</b> ('+esc(L.it.method)+')</td></tr>'
+  +'<tr><th>Уақыт</th><td>'+esc(r?r.created:new Date(x.created).toLocaleString('ru-RU'))+'</td></tr></tbody></table></div>';
+}
+function previewReceipt(){
+ const L=lookupReceipt(),box=$('cancelInfo');
+ if(!L.no){box.innerHTML='';return}
+ if(!L.it){box.innerHTML='<p style="color:#ff9a8a;margin-top:12px"><b>Чек №'+esc(L.no)+' табылмады.</b> '+(L.other?'Бундай номер алдыңғы сменада бар. Отказды админ жасайды (Админ → Отказ → смена таңлаң).':'Бундай номер жоқ, отказ етилмейди.')+'</p>';return}
+ box.innerHTML=receiptInfoHtml(L)+(L.it.cancelled?'<p style="color:#ff9a8a">Бул чек бойынша отказ <b>бұрын жасалған</b>.</p>':L.it.method==='Click'?'<p style="color:#ff9a8a"><b>Click төлемімен төленген чекке отказ жасалмайды.</b> Тек нақ пул чегіне отказ болады.</p>':'<p style="color:#7ee2a8">✅ Чек табылды. Отказ басыўға болады.</p>');
+}
+async function doCancel(){
+ const L=lookupReceipt();
+ if(!L.no){alert('Чек номерин жазың.');return}
+ if(!L.it){previewReceipt();alert('Чек №'+L.no+' табылмады. Отказ етилмейди.');return}
+ const it=L.it,kind=L.kind;
+ if(it.cancelled){previewReceipt();alert('Бул чек бойынша отказ бұрын жасалған.');return}
+ if(it.method==='Click'){previewReceipt();alert('Click төлемімен төленген чекке отказ жасалмайды. Тек нақ пул чегіне отказ болады.');return}
+ const reason=($('cancelReason').value||'').trim()||'—';
+ if(!await uiConfirm('Чек №'+it.receiptNo+' бойынша отказ жасалсын ба?\nҚайтарылатуғын сумма: '+money(it.amount)))return;
+ it.cancelled=true;it.cancelledAt=new Date().toISOString();
+ if(kind==='sale'){const p=products.find(v=>v.id===it.productId);if(p){p.stock=Number(p.stock||0)+Number(it.qty||0);saveProducts()}saveSales()}else save();
+ const c={id:'C'+Date.now(),receiptNo:it.receiptNo,kind,refId:it.id,name:kind==='reg'?(it.guest+(it.guest2?' / '+it.guest2:'')):(it.name+' × '+it.qty),room:it.room,amount:it.amount,method:it.method,reason,shiftId:currentShiftId,created:new Date().toISOString()};
+ cancellations.push(c);saveCancellations();
+ $('cancelNo').value='';$('cancelReason').value='';
+ $('cancelInfo').innerHTML='<p style="color:var(--gold2);margin-top:12px">✅ Чек №'+esc(c.receiptNo)+' бойынша отказ қабыллынды. '+money(c.amount)+' қайтарылады.</p>';
+ renderRooms();renderRows();renderCancelList();if(adminUnlocked)renderAdmin();
+ fillCancelReceipt(c);printNow();
+ $('cancelNo').focus();
+}
+function fillCancelReceipt(c){
+ $('rTitle').textContent='ОТКАЗ ЧЕГИ';$('rRegBlock').style.display='none';$('rSaleBlock').style.display='none';$('rCancelBlock').style.display='block';
+ $('rAddress').textContent=settings.address||'';$('rNo').textContent=c.receiptNo;$('rDate').textContent=new Date(c.created).toLocaleString('ru-RU');
+ $('rCType').textContent=c.kind==='reg'?'Регистрация':'Суў сатыў';$('rCName').textContent=c.name;$('rCRoom').textContent=c.room;$('rCReason').textContent=c.reason;
+ $('rMethod').textContent=c.method;$('rAmtLbl').textContent='ҚАЙТАРЫЛДЫ:';$('rAmount').textContent=money(c.amount);$('rStaff').textContent='—';
+}
+const cnlRow=c=>`<tr><td>${esc(new Date(c.created).toLocaleString('ru-RU'))}</td><td><b>${esc(c.receiptNo)}</b></td><td>${esc(c.name)}</td><td>${money(c.amount)}</td><td>${esc(c.reason)}</td></tr>`;
+function renderCancelList(){const el=$('cancelRows');if(!el)return;el.innerHTML=cancellations.filter(c=>c.shiftId===currentShiftId).slice().reverse().map(cnlRow).join('')||'<tr><td colspan="5">Отказ жоқ</td></tr>'}
+function renderAdminCancels(){const el=$('adminCancelRows');if(!el)return;el.innerHTML=cancellations.slice().reverse().map(cnlRow).join('')||'<tr><td colspan="5">Отказ жоқ</td></tr>'}
+function closeReceiptPreview(){const m=$('rcptModal');if(m){m.remove();const g=$('guest');if(g&&g.offsetParent)g.focus()}}
+function showReceiptPreview(){
+ closeReceiptPreview();
+ const html=$('receipt').innerHTML.replace(/ id="/g,' data-i="');
+ const m=document.createElement('div');m.id='rcptModal';
+ m.innerHTML='<div class="rcptBox"><div class="rcptPaper">'+html+'</div><div class="actions" style="justify-content:center"><button class="primary" onclick="reprintPreview()">🖨 Қайта басыў</button><button class="secondary" onclick="closeReceiptPreview()">Жабыў</button></div></div>';
+ m.addEventListener('click',e=>{if(e.target===m)closeReceiptPreview()});
+ document.body.appendChild(m);
+}
+function reprintPreview(){
+ const t=$('rTitle');if(!t.textContent.includes('КӨШИРМЕ'))t.textContent+=' (КӨШИРМЕ)';
+ showReceiptPreview();printReceiptNow();
+}
+let _printLock=false;
+function receiptDocHtml(W,inner){
+ const rf=W>=70?12:11,big=W>=70?17:15;
+ return '<!doctype html><html><head><meta charset="utf-8"><style>'
+ +'html,body{margin:0;padding:0;background:#fff}'
+ +'#r{width:'+(W-4)+'mm;margin:0 auto;padding:2mm 0 3mm;font:700 '+rf+'px/1.3 Arial,Helvetica,sans-serif;color:#000;-webkit-text-stroke:.25px #000}'
+ +'#r *{color:#000;font-weight:700;background:none}'
+ +'#r h2{margin:0 0 2px;text-align:center;font-size:'+(rf+8)+'px;letter-spacing:1px}'
+ +'#r .center{text-align:center}#r hr{border:0;border-top:2px dashed #000;margin:4px 0}'
+ +'#r .rline{display:flex;justify-content:space-between;gap:6px;margin:2px 0}'
+ +'#r #rNo,#r #rAmount{font-size:'+big+'px}#r #rRoom,#r #rOut,#r #rLeft{font-size:'+(rf+3)+'px}'
+ +'#r #rAddress:empty{display:none}'
+ +'</style></head><body><div id="r">'+(inner!=null?inner:$('receipt').innerHTML)+'</div></body></html>';
+}
+function printReceiptNow(inner){
+ inner=typeof inner==='string'?inner:$('receipt').innerHTML;if(_printLock){setTimeout(()=>printReceiptNow(inner),2600);return}_printLock=true;setTimeout(()=>{_printLock=false},2500);
+ const W=settings.paper==='80'?72:48;
+ let f=$('printFrame');
+ if(!f){f=document.createElement('iframe');f.id='printFrame';f.setAttribute('aria-hidden','true');f.style.cssText='position:fixed;left:-10000px;top:0;width:320px;height:400px;border:0';document.body.appendChild(f)}
+ const d=f.contentDocument;d.open();d.write(receiptDocHtml(W,typeof inner==='string'?inner:null));d.close();
+ setTimeout(()=>{
+  const h=Math.ceil(d.getElementById('r').offsetHeight*25.4/96)+3;
+  const st=d.createElement('style');st.textContent='@page{size:'+W+'mm '+Math.max(h,30)+'mm;margin:0}';d.head.appendChild(st);
+  if(window.__ghPrintHook){window.__ghPrintHook(d.documentElement.outerHTML);return}
+  try{f.contentWindow.focus();f.contentWindow.print()}catch(e){window.print()}
+ },50);
+}
+function toast(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
+function printNow(){$('rPhone').textContent=settings.phone||'+998 91 3751907';const no=$('rNo').textContent;if(settings.preview)showReceiptPreview();printReceiptNow();toast('🖨 Чек '+no+' басылды')}
+function fillSaleReceipt(x){
+ $('rCancelBlock').style.display='none';$('rAmtLbl').textContent='ТӨЛЕНГЕН:';
+ $('rTitle').textContent='СУЎ САТЫЎ ЧЕГИ';$('rRegBlock').style.display='none';$('rSaleBlock').style.display='block';
+ $('rAddress').textContent=settings.address||'';$('rNo').textContent=x.receiptNo||'—';$('rDate').textContent=new Date(x.created).toLocaleString('ru-RU');
+ $('rSRoom').textContent=x.room;$('rSName').textContent=x.name;$('rSQty').textContent=x.qty+' дана';$('rSPrice').textContent=money(x.price);
+ $('rMethod').textContent=x.method;$('rAmount').textContent=money(x.amount);$('rStaff').textContent=x.staff||'—';
+}
+function reprintReceipt(id){
+ const r=records.find(v=>v.id===id),x=sales.find(v=>v.id===id);
+ if(r)fillReceipt(r);else if(x)fillSaleReceipt(x);else return;
+ $('rTitle').textContent+=' (КӨШИРМЕ)';printNow();
+}
+function roomState(room){
+ const now=Date.now();
+ return records.filter(r=>!r.cancelled&&!r.left&&String(r.room)===String(room)&&new Date(r.in).getTime()<=now&&new Date(r.out).getTime()>now)
+   .sort((a,b)=>new Date(b.in)-new Date(a.in))[0];
+}
+function roomTile(n){
+ const r=roomState(n),sel=$('room').value===String(n)?' sel':'';
+ if(r)return `<div class="room-tile busy${sel}" data-busy="${n}"><b>${n}-бөлме</b><small>${esc(r.guest)}</small><small>Шығыў: ${esc(fmtT(r.out))}</small><small>Қалды: ${esc(leftText(r.out))}</small></div>`;
+ return `<div class="room-tile${sel}" data-room="${n}"><b>${n}-бөлме</b><small>БОС</small></div>`;
+}
+function renderRooms(){
+ const L=$('roomsL'),R=$('roomsR');if(!L||!R)return;
+ const busyN=[...Array(16)].filter((_,i)=>roomState(i+1)).length,rc=$('roomCount');
+ if(rc)rc.innerHTML='Бос: <b style="color:#7ee2a8">'+(16-busyN)+'</b> · Бос емес: <b style="color:#ff9a8a">'+busyN+'</b>';
+ L.innerHTML=[1,2,3,4,5,6,7,8].map(roomTile).join('');R.innerHTML=[9,10,11,12,13,14,15,16].map(roomTile).join('');
+}
+document.addEventListener('click',e=>{
+ const bt=e.target.closest('.room-tile[data-busy]');if(bt){openRoomMenu(Number(bt.dataset.busy));return}
+ const t=e.target.closest('.room-tile[data-room]');if(!t)return;$('room').value=t.dataset.room;renderRooms();$('duration').focus()});
+function closeRoomMenu(){const m=$('roomModal');if(m)m.remove()}
+function openRoomMenu(n){
+ const r=roomState(n);if(!r)return;closeRoomMenu();
+ const free=[...Array(16)].map((_,i)=>i+1).filter(k=>k!==n&&!roomState(k));
+ const m=document.createElement('div');m.id='roomModal';m.className='ovl';
+ m.innerHTML=`<div class="ovlBox"><h2>${n}-бөлме</h2><p class="note"><b>${esc(r.guest)}</b> · чек ${esc(r.receiptNo||'—')}<br>Шығыў: ${esc(fmtT(r.out))} · Қалды: ${esc(leftText(r.out))}</p>
+ <label>Басқа бөлмеге көшириў (тек бөлме номери өзгереди)<select id="moveTo"><option value="">Бос бөлмени таңдаң</option>${free.map(k=>`<option value="${k}">${k}-бөлме</option>`).join('')}</select></label>
+ <div class="actions" style="flex-direction:column"><button class="primary" onclick="moveRoom('${esc(r.id)}')">➡️ Көшириў</button><button class="secondary" onclick="pickRoomForNew(${n})">👤 Жаңа клиентти усы бөлмеге қойыў</button><button class="danger" onclick="guestLeft('${esc(r.id)}')">🚪 Клиент шығып кетти (бөлме босайды)</button><button class="secondary" onclick="closeRoomMenu()">Жабыў</button></div></div>`;
+ m.addEventListener('click',e=>{if(e.target===m)closeRoomMenu()});document.body.appendChild(m);
+}
+function moveRoom(id){
+ const to=$('moveTo').value;if(!to){alert('Қай бөлмеге көширемиз? Бос бөлмени таңдаң.');return}
+ const r=records.find(v=>v.id===id);if(!r)return;if(roomState(to)){alert('Бул бөлме бос емес.');return}
+ const from=r.room;r.room=to;(r.moves=r.moves||[]).push({from,to,at:new Date().toISOString()});
+ save();closeRoomMenu();renderRooms();renderRows();if(adminUnlocked)renderAdmin();toast('➡️ '+from+' → '+to+'-бөлме');
+}
+async function guestLeft(id){
+ const r=records.find(v=>v.id===id);if(!r)return;
+ if(!await uiConfirm(r.room+'-бөлме: '+r.guest+' шығып кетти деп белгиленсин бе? Бөлме босайды.'))return;
+ r.left=true;r.leftAt=new Date().toISOString();save();closeRoomMenu();renderRooms();renderRows();toast('🚪 '+r.room+'-бөлме босады');
+}
+function pickRoomForNew(n){closeRoomMenu();$('room').value=String(n);renderRooms();$('guest').focus();toast('Жаңа клиент '+n+'-бөлмеге қойылады. Алдыңғысы шығып кетти деп белгиленеди')}
+$('room').addEventListener('change',renderRooms);setInterval(renderRooms,20000);
+function enableAlerts(){
+ if('Notification' in window){Notification.requestPermission().catch(()=>'denied').then(p=>{$('alarmStatus').textContent=p==='granted'?'Хабарлама рухсаты берилди. Будильник қосылды.':'Хабарлама рухсаты берилмеди. Программа ашық турыўы керек.';});}
+ else $('alarmStatus').textContent='Бул браузер хабарламаларды қолламайды. Даўыслы будильник программа ашық турғанда ислеўи мүмкин.';
+}
+function ringAlarm(r){
+ try{const C=window.AudioContext||window.webkitAudioContext;if(C){const c=new C();[0,0.35,0.7].forEach(t=>{const o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=880;g.gain.setValueAtTime(.18,c.currentTime+t);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+t+.22);o.start(c.currentTime+t);o.stop(c.currentTime+t+.23)});}}
+ catch(e){}
+ if('Notification' in window&&Notification.permission==='granted')new Notification('GRAND HOSTEL — ўақыт тамам болды',{body:`${r.room}-бөлме: ${r.guest}${r.guest2?' / '+r.guest2:''}. Клиенттиң шығыў ўақыты жетти.`});
+ else alert(`БУДИЛЬНИК! ${r.room}-бөлме. ${r.guest} клиенттиң шығыў ўақыты жетти.`);
+}
+function checkAlarms(){
+ const now=Date.now();
+ records.forEach(r=>{
+  if(r.cancelled||r.left)return;
+  const end=new Date(r.out).getTime();
+  if(end<=now&&!alarmed.includes(r.id)){
+   alarmed.push(r.id);localStorage.setItem('gh_alarmed',JSON.stringify(alarmed));if(now-end<15*60000)ringAlarm(r);
+  }
+ });
+ renderRooms();
+}
+
+function showAdmin(btn){
+ if(!adminUnlocked){alert('Админ панели тек админ аккаунты ушын.');return}
+ document.querySelectorAll('.panel').forEach(x=>x.classList.add('hidden'));
+ ['admin','adminContent','archiveCard'].forEach(i=>$(i).classList.remove('hidden'));$('adminLogin').classList.add('hidden');
+ document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));btn.classList.add('active');renderAdmin();
+}
+function lockAdmin(){document.querySelector('.tab').click()}
+function renderAdmin(){
+ if(!adminUnlocked)return;
+ $('receiptCount').textContent=shiftNums(currentShiftId).length;
+ 
+ const cur=x=>x.shiftId===currentShiftId,sm=l=>l.filter(cur).reduce((a,x)=>a+Number(x.amount||0),0);
+ const cnT=sm(cancellations),exT=sm(expenses),slT=sm(sales),hsT=sm(records);
+ $('adminRegCount').textContent=records.filter(cur).length;$('adminTotal').textContent=money(hsT);
+ $('adminExpTotal').textContent=money(exT);$('adminCancelTotal').textContent=money(cnT);$('adminSalesTotal').textContent=money(slT);$('adminNet').textContent=money(hsT+slT-exT-cnT);
+ renderArchive();renderWater();renderShiftArchives();renderAdminExpenses();renderAdminCancels();
+}
+function renderArchive(){
+ if(!adminUnlocked)return;
+ const tsOf=id=>Number(String(id).replace(/\D/g,''))||0;
+ const list=[
+  ...records.map(r=>({id:r.id,no:r.receiptNo,who:r.guest+(r.guest2?' / '+r.guest2:''),room:r.room,amount:r.amount,time:r.created,c:r.cancelled,sid:r.shiftId})),
+  ...sales.map(x=>({id:x.id,no:x.receiptNo,who:'💧 '+x.name+' × '+x.qty,room:x.room,amount:x.amount,time:new Date(x.created).toLocaleString('ru-RU'),c:x.cancelled,sid:x.shiftId}))
+ ].sort((p,q)=>tsOf(q.id)-tsOf(p.id));
+ $('archiveRows').innerHTML=list.map(r=>`<tr style="${r.c?'opacity:.5;text-decoration:line-through':''}"><td>${esc(r.no||'—')}</td><td>${esc(r.who)}${r.c?' 🚫':''}</td><td>${esc(r.room)}</td><td>${money(r.amount)}</td><td>${esc(r.time)}</td><td>${esc(shiftLabelOf(r.sid))}</td><td><button class="secondary" style="padding:6px 10px" onclick="reprintReceipt('${esc(r.id)}')">🖨</button></td></tr>`).join('')||'<tr><td colspan="7">Архив ҳәзирше бос</td></tr>';
+}
+function renderRows(){const nowT=Date.now();$('rows').innerHTML=records.filter(r=>r.shiftId===currentShiftId||(!r.cancelled&&!r.left&&new Date(r.out).getTime()>nowT)).slice().reverse().map(r=>`<tr style="${r.cancelled?'opacity:.5;text-decoration:line-through':''}"><td>${esc(r.receiptNo||'—')}</td><td>${esc(r.guest)}${r.cancelled?' 🚫 ОТКАЗ':''}${r.shiftId!==currentShiftId?' <small>(алдыңғы смена)</small>':''}${r.left?' <small>(шығып кетти)</small>':''}${r.moves&&r.moves.length?' <small>(бөлме '+esc(r.moves[0].from)+' → '+esc(r.moves[r.moves.length-1].to)+')</small>':''}</td><td>${esc(r.room)}</td><td>${money(r.amount)}</td><td>${esc(r.created)}</td></tr>`).join('')||'<tr><td colspan="5">Ҳәзирше регистрация жоқ</td></tr>'}
+function sameDay(ts,d){return new Date(ts).toLocaleDateString('ru-RU')===new Date(d+'T00:00:00').toLocaleDateString('ru-RU')}
+function renderReport(){
+ const bd=breakdown(currentShiftId),ts=Number(String(currentShiftId).split('-')[1]);
+ $('reportInfo').textContent=shiftTypeLabel(shiftType)+' смена · ашылды '+(ts?new Date(ts).toLocaleString('ru-RU'):'—')+' · барлығы усы сменадан есапланады';
+ const set=(id,v,m)=>{$(id).textContent=m===0?v:money(v)};
+ set('count',bd.regCount,0);set('total',bd.regTotal);set('salesTotal',bd.salesTotal);set('salesCount',bd.salesCount,0);set('grandTotal',bd.total);
+ set('cashTotal',bd.cashIn);set('expTotal',bd.exp);set('cashRef',bd.cashRef);set('cashNet',bd.cashNet);
+ set('clickTotal',bd.clickIn);set('clickRef',bd.clickRef);set('clickNet',bd.clickNet);
+ set('expCount',bd.expCount,0);set('cnlCount',bd.cnlCount,0);set('netTotal',bd.net);
+}
+$('reportDate').addEventListener('change',renderReport);
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+function saveProducts(){localStorage.setItem('gh_products',JSON.stringify(products))}
+function saveSales(){localStorage.setItem('gh_sales',JSON.stringify(sales))}
+function addStock(){
+ const name=$('productName').value.trim(),price=Number($('productPrice').value),qty=Number($('productQty').value);
+ if(!name||price<=0||qty<=0||!Number.isInteger(qty)){alert('Товар аты, баҳасы ҳәм саны дурыс толтырылсын.');return}
+ let p=products.find(x=>x.name.toLowerCase()===name.toLowerCase());
+ if(p){p.stock+=qty;p.price=price}else products.push({id:'P'+Date.now(),name,price,stock:qty});
+ saveProducts();$('productName').value='';$('productPrice').value='';$('productQty').value='';renderWater();alert('Товар қоймаға киритилди.');
+}
+function sellProduct(){
+ const id=$('saleProduct').value,room=$('saleRoom').value,qty=Number($('saleQty').value),method=$('saleMethod').value,p=products.find(x=>x.id===id);
+ if(!p||!room||!Number.isInteger(qty)||qty<1){alert('Бөлме, товар ҳәм санын таңдаң.');return}
+ if(p.stock<qty){alert('Қоймада бундай сан жеткиликсиз. Қалғаны: '+p.stock);return}
+ const amount=p.price*qty;
+ const sale={id:'S'+Date.now(),receiptNo:nextReceiptNo(),shiftId:currentShiftId,productId:p.id,name:p.name,room,qty,price:p.price,amount,method,created:new Date().toISOString()};sales.push(sale);
+ p.stock-=qty;saveProducts();saveSales();renderWater();if(!$('report').classList.contains('hidden'))renderReport();if(adminUnlocked)renderAdmin();
+ fillSaleReceipt(sale);printNow();
+ toast('✅ Сатыў сақланды · '+money(amount));
+}
+function renderWater(){
+ if(!waterUnlocked)return;
+ if($('stockRows'))$('stockRows').innerHTML=products.map(p=>`<tr><td>${esc(p.name)}</td><td>${money(p.price)}</td><td>${p.stock}</td></tr>`).join('')||'<tr><td colspan="3">Товар ҳәзирше жоқ</td></tr>';
+ $('saleProduct').innerHTML='<option value="">Товарды таңдаң</option>'+products.filter(p=>p.stock>0).map(p=>`<option value="${esc(p.id)}">${esc(p.name)} — ${money(p.price)} (қалды: ${p.stock})</option>`).join('');
+ $('salesRows').innerHTML=sales.slice().reverse().map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.room)}</td><td>${x.qty}</td><td>${money(x.amount)}</td><td>${esc(x.method)}</td><td>${new Date(x.created).toLocaleString('ru-RU')}</td></tr>`).join('')||'<tr><td colspan="6">Сатыў жоқ</td></tr>';
+}
+
+
+function saveExpenses(){localStorage.setItem('gh_expenses',JSON.stringify(expenses))}
+function expNoNext(){const n=Math.max(0,...expenses.filter(x=>x.shiftId===currentShiftId).map(x=>parseInt(String(x.no||'').replace(/\D/g,''),10)||0))+1;return 'Р-'+String(n).padStart(3,'0')}
+function expenseReceiptHtml(x,copy){
+ const d=new Date(x.created).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+ return '<h2>GRAND HOSTEL</h2><div class="center">РАСХОД ЧЕГИ'+(copy?' (КӨШИРМЕ)':'')+'</div><hr>'
+  +'<div class="rline"><span>№:</span><b>'+esc(x.no||'')+'</b></div><div class="rline"><span>Сана:</span><b>'+esc(d)+'</b></div><hr>'
+  +'<div>Не ушын: <b>'+esc(x.name)+'</b></div><div>Ким алды: <b>'+esc(x.who||'—')+'</b></div><hr>'
+  +'<div class="rline" style="font-size:15px"><span>СУММА:</span><b>-'+money(x.amount)+'</b></div><div class="rline"><span>Төлем:</span><b>Нақ пул</b></div><hr><div class="center">Қол: ____________</div>';
+}
+function printExpenseReceipt(x,copy){printReceiptNow(expenseReceiptHtml(x,copy));toast('🖨 Расход чеги '+(x.no||'')+' басылды')}
+function reprintExpense(id){const x=expenses.find(v=>v.id===id);if(x)printExpenseReceipt(x,true)}
+function addExpense(){
+ const name=$('expName').value.trim(),who=$('expWho').value.trim(),amount=Number($('expAmount').value)*1000,method='Нақ пул';
+ if(!name||!(amount>0)){alert('Расход себебин ҳәм суммасын жазың.');return}
+ if(!who){alert('Ким алғанын (ким расход жасағанын) жазың.');$('expWho').focus();return}
+ const x={id:'E'+Date.now(),no:expNoNext(),shiftId:currentShiftId,name,who,amount,method,created:new Date().toISOString()};
+ expenses.push(x);
+ saveExpenses();$('expName').value='';$('expAmount').value='';renderExpenses();if(adminUnlocked)renderAdmin();
+ printExpenseReceipt(x,false);
+ $('expName').focus();
+}
+async function deleteExpense(id){
+ if(!adminUnlocked){alert('Расходты тек админ өшире алады.');return}
+ if(!await uiConfirm('Бул расходты өширемиз бе?'))return;
+ expenses=expenses.filter(x=>x.id!==id);saveExpenses();renderExpenses();renderAdmin();
+}
+function expRowHtml(x){return `<tr><td>${new Date(x.created).toLocaleString('ru-RU')}</td><td><b>${esc(x.no||'')}</b> ${esc(x.name)}<br><small>Ким алды: ${esc(x.who||'—')}</small></td><td>${money(x.amount)}</td><td>${esc(x.method)}</td><td>${adminUnlocked?`<button class="secondary" style="padding:6px 10px" onclick="reprintExpense('${esc(x.id)}')">🖨</button> <button class="danger" style="padding:6px 10px" onclick="deleteExpense('${esc(x.id)}')">✕</button>`:''}</td></tr>`}
+function renderExpenses(){
+ const el=$('expRows');if(!el)return;
+ const cur=expenses.filter(x=>x.shiftId===currentShiftId);
+ $('expShiftCount').textContent=cur.length;$('expShiftTotal').textContent=money(cur.reduce((a,x)=>a+Number(x.amount||0),0));
+ el.innerHTML=cur.slice().reverse().map(expRowHtml).join('')||'<tr><td colspan="5">Расход жоқ</td></tr>';
+ const dl=$('whoList');if(dl)dl.innerHTML=[...new Set(expenses.map(x=>x.who).filter(Boolean))].map(w=>'<option value="'+esc(w)+'">').join('');
+}
+function renderAdminExpenses(){
+ const el=$('adminExpRows');if(!el)return;
+ el.innerHTML=expenses.slice().reverse().map(expRowHtml).join('')||'<tr><td colspan="5">Расход жоқ</td></tr>';
+}
+function shiftOpenedAt(x){
+ if(x.openedAt)return x.openedAt;
+ const t=Number(String(x.id||'').split('-')[1]);
+ return t?new Date(t).toLocaleString('ru-RU'):'—';
+}
+function renderShiftArchives(){
+ const cur=$('curShift');
+ if(cur){const t=Number(String(currentShiftId).split('-')[1]);cur.textContent='Ҳәзирги смена ашылды: '+(t?new Date(t).toLocaleString('ru-RU'):'—')}
+ const el=$('shiftRows');if(!el)return;
+ const n=shiftArchives.length;
+ el.innerHTML=shiftArchives.slice().reverse().map((x,i)=>`<tr><td>№${n-i}${x.type?' '+esc(shiftTypeLabel(x.type)):''}</td><td>${esc(shiftOpenedAt(x))}</td><td><b>${esc(x.closedAt)}</b></td><td>${rcptRange(x)}</td><td>${x.regCount}</td><td>${money(x.hostelTotal)}</td><td>${money(x.salesTotal)}</td><td>${money(x.expenseTotal||0)}</td><td>${money(x.cashNet!=null?x.cashNet:breakdown(x.id).cashNet)}</td><td>${money(x.clickNet!=null?x.clickNet:breakdown(x.id).clickNet)}</td><td><b>${money(x.net!=null?x.net:x.total)}</b></td><td><button class="secondary" style="padding:6px 10px" onclick="showShift('${esc(x.id)}')">Көриў</button></td></tr>`).join('')||'<tr><td colspan="12">Жабылған смена жоқ</td></tr>';
+}
+function showShift(id){
+ const x=shiftArchives.find(v=>v.id===id),box=$('shiftDetail');if(!x||!box)return;
+ const L=(live,snap)=>live.length?live:(snap||[]),no=r=>parseInt(r.receiptNo,10)||0;
+ const regs=L(records.filter(r=>r.shiftId===id),x.regs).slice().sort((p,q)=>no(p)-no(q)),sl=L(sales.filter(r=>r.shiftId===id),x.salesList).slice().sort((p,q)=>no(p)-no(q)),ex=L(expenses.filter(r=>r.shiftId===id),x.expList);
+ const T=v=>v?new Date(v).toLocaleString('ru-RU'):'—';
+ box.innerHTML=`<div class="card" style="margin-top:12px"><h2>${x.type?esc(shiftTypeLabel(x.type))+' · ':''}Смена: ${esc(shiftOpenedAt(x))} → ${esc(x.closedAt)}</h2>
+ ${bdTable(x.cashNet!=null&&!records.some(r=>r.shiftId===id)?{cashIn:x.cashIn,clickIn:x.clickIn,total:(x.cashIn||0)+(x.clickIn||0),exp:x.expenseTotal||0,refund:x.refundTotal||0,cashNet:x.cashNet,clickNet:x.clickNet,net:x.net}:breakdown(id))}
+ <p class="note" style="margin-top:12px">Регистрация</p><div class="scroll"><table><thead><tr><th>Чек №</th><th>Клиент</th><th>Бөлме</th><th>Сумма</th><th>Төлем</th><th>Уақыт</th></tr></thead><tbody>${regs.map(r=>`<tr><td>${esc(r.receiptNo||'—')}</td><td>${esc(r.guest)}${r.guest2?' / '+esc(r.guest2):''}${r.cancelled?' 🚫 ОТКАЗ':''}</td><td>${esc(r.room)}</td><td>${money(r.amount)}</td><td>${esc(r.method)}</td><td>${esc(r.created)}</td></tr>`).join('')||'<tr><td colspan="6">Жоқ</td></tr>'}</tbody></table></div>
+ <p class="note" style="margin-top:12px">Су / товар</p><div class="scroll"><table><thead><tr><th>Чек №</th><th>Товар</th><th>Бөлме</th><th>Саны</th><th>Сумма</th><th>Уақыт</th></tr></thead><tbody>${sl.map(r=>`<tr><td>${esc(r.receiptNo||'—')}</td><td>${esc(r.name)}${r.cancelled?' 🚫 ОТКАЗ':''}</td><td>${esc(r.room)}</td><td>${r.qty}</td><td>${money(r.amount)}</td><td>${T(r.created)}</td></tr>`).join('')||'<tr><td colspan="6">Жоқ</td></tr>'}</tbody></table></div>
+ <p class="note" style="margin-top:12px">Расход</p><div class="scroll"><table><thead><tr><th>Не ушын</th><th>Сумма</th><th>Төлем</th><th>Уақыт</th></tr></thead><tbody>${ex.map(r=>`<tr><td>${esc(r.name)}</td><td>${money(r.amount)}</td><td>${esc(r.method)}</td><td>${T(r.created)}</td></tr>`).join('')||'<tr><td colspan="4">Жоқ</td></tr>'}</tbody></table></div>
+ <p class="note" style="margin-top:12px">Отказ</p><div class="scroll"><table><thead><tr><th>Чек №</th><th>Не/кім</th><th>Сумма</th><th>Себеп</th></tr></thead><tbody>${(x.cancelList||[]).map(c=>`<tr><td>${esc(c.receiptNo)}</td><td>${esc(c.name)}</td><td>${money(c.amount)}</td><td>${esc(c.reason)}</td></tr>`).join('')||'<tr><td colspan="4">Жоқ</td></tr>'}</tbody></table></div>
+ <div class="actions"><button class="secondary" onclick="$('shiftDetail').innerHTML=''">Жабыў</button><button onclick="printShiftReportById('${esc(id)}')">🖨 Есапты басыў</button></div></div>`;
+ box.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function closeShift(){
+ if($('shiftModal'))return;
+ const sug=shiftType==='day'?'night':'day',m=document.createElement('div');
+ m.id='shiftModal';m.className='ovl';
+ m.innerHTML=`<div class="ovlBox"><h2>Сменаны жабыў</h2><p class="note">Ҳәзирги смена (${shiftTypeLabel(shiftType)}) есабы. Расход нақ пулдан алынған:</p>${bdTable(breakdown(currentShiftId))}<p class="note">Есап ўақты менен архивке сақланады, жаңа смена барлығы нолден басланады. Бос емес бөлмелер сақланады.</p><p class="note"><b>Жаңа смена қайсы?</b></p><div class="actions" style="flex-direction:column"><button class="${sug==='day'?'primary':'secondary'}" onclick="doCloseShift('day')">☀️ День сменасын ашыў</button><button class="${sug==='night'?'primary':'secondary'}" onclick="doCloseShift('night')">🌙 Ночь сменасын ашыў</button><button class="secondary" onclick="$('shiftModal').remove()">Бийкар</button></div></div>`;
+ document.body.appendChild(m);
+}
+function bdOf(x){
+ const live=records.some(r=>r.shiftId===x.id)||sales.some(r=>r.shiftId===x.id)||expenses.some(r=>r.shiftId===x.id);
+ if(x.cashNet!=null&&!live)return {regCount:x.regCount||0,salesCount:(x.salesList||[]).length,cashIn:x.cashIn||0,clickIn:x.clickIn||0,total:(x.cashIn||0)+(x.clickIn||0),exp:x.expenseTotal||0,refund:x.refundTotal||0,cashNet:x.cashNet,clickNet:x.clickNet,net:x.net};
+ return breakdown(x.id);
+}
+function shiftLists(x){
+ const L=(live,snap)=>live.length?live:(snap||[]);
+ return {A:L(records.filter(r=>r.shiftId===x.id),x.regs),S:L(sales.filter(r=>r.shiftId===x.id),x.salesList),E:L(expenses.filter(r=>r.shiftId===x.id),x.expList),C:L(cancellations.filter(r=>r.shiftId===x.id),x.cancelList)};
+}
+function printShiftReport(x,bdIn){
+ const b=bdIn||bdOf(x),ls=shiftLists(x);
+ const hm=v=>{const d=new Date(v);return isNaN(d)?'':d.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'})};
+ const t0=Number(String(x.id).split('-')[1]),opened=x.openedAt||(t0?new Date(t0).toLocaleString('ru-RU'):'—');
+ const cut=v=>esc(String(v||'').replace(/:\d\d$/,''));
+ const row=(l,v,big)=>'<div class="rline"'+(big?' style="font-size:14px"':'')+'><span>'+l+'</span><b>'+money(v)+'</b></div>';
+ const item=(l,v,sub)=>'<div class="rline" style="font-size:11px"><span style="min-width:0;overflow-wrap:anywhere">'+l+'</span><b style="white-space:nowrap">'+v+'</b></div>'+(sub?'<div style="font-size:10px">'+sub+'</div>':'');
+ const sec=t=>'<hr><div class="center" style="font-size:11px">'+t+'</div>';
+ let h='<h2>GRAND HOSTEL</h2><div class="center">СМЕНА ЕСАБАТЫ · '+(x.type==='night'?'НОЧЬ':'ДЕНЬ')+'</div><hr>'
+  +'<div class="rline"><span>Ашылды:</span><b>'+cut(opened)+'</b></div><div class="rline"><span>Жабылды:</span><b>'+cut(x.closedAt)+'</b></div>'
+  +'<div class="rline"><span>Регистрация:</span><b>'+(b.regCount||ls.A.length)+' дана · '+money(ls.A.reduce((n,r)=>n+Number(r.amount||0),0))+'</b></div>'
+  +'<hr>'+row('Нақ пул кирим:',b.cashIn)+row('Click кирим:',b.clickIn)+row('Жалпы кирим:',b.total);
+ // registrations (all receipts of the shift)
+ h+=sec('— РЕГИСТРАЦИЯ —')+(ls.A.length?ls.A.slice().sort((p,q)=>(parseInt(p.receiptNo,10)||0)-(parseInt(q.receiptNo,10)||0)).map(r=>item('№'+esc(r.receiptNo||'—')+' '+esc(r.guest)+(r.cancelled?' (отказ)':''),money(r.amount),'Бөлме '+esc(r.room)+' · '+esc(r.method)+' · '+esc(fmtT(r.in)))).join(''):'<div class="center">жоқ</div>');
+ // water
+ const g={};ls.S.forEach(v=>{const o=g[v.name]||(g[v.name]={q:0,a:0});o.q+=Number(v.qty||0);o.a+=Number(v.amount||0)});
+ h+=sec('— СУ САТЫЎ —')+(Object.keys(g).length?Object.keys(g).map(k=>item(esc(k)+' × '+g[k].q,money(g[k].a))).join('')+row('Су жәми:',ls.S.reduce((n,v)=>n+Number(v.amount||0),0)):'<div class="center">жоқ</div>');
+ // expenses
+ h+=sec('— РАСХОД (нақ пулдан) —')+(ls.E.length?ls.E.map(e=>item(hm(e.created)+' '+esc(e.name),'-'+money(e.amount),e.who?'Ким алды: '+esc(e.who):'')).join('')+row('Расход жәми:',-ls.E.reduce((n,e)=>n+Number(e.amount||0),0)):'<div class="center">жоқ</div>');
+ // cancellations
+ h+=sec('— ОТКАЗ —')+(ls.C.length?ls.C.map(c=>item(hm(c.created)+' №'+esc(c.receiptNo)+' '+esc(c.name),'-'+money(c.amount),esc(c.method)+(c.reason&&c.reason!=='—'?' · '+esc(c.reason):''))).join('')+row('Отказ жәми:',-ls.C.reduce((n,c)=>n+Number(c.amount||0),0)):'<div class="center">жоқ</div>');
+ h+='<hr>'+row('КАССАДА НАҚ:',b.cashNet,1)+row('Click қалдығы:',b.clickNet)+row('ТАЗА ЖӘМИ:',b.net,1)+'<hr><div class="center">Қол: ____________</div>';
+ printReceiptNow(h);
+}
+function printShiftReportById(id){const x=shiftArchives.find(v=>v.id===id);if(x)printShiftReport(x)}
+function doCloseShift(type){
+ const mo=$('shiftModal');if(mo)mo.remove();
+ const a=records.filter(r=>r.shiftId===currentShiftId),b=sales.filter(r=>r.shiftId===currentShiftId),c=expenses.filter(r=>r.shiftId===currentShiftId),cn=cancellations.filter(r=>r.shiftId===currentShiftId);
+ const sum=x=>x.reduce((n,r)=>n+Number(r.amount||0),0);
+ const t0=Number(String(currentShiftId).split('-')[1]),closed=new Date().toLocaleString('ru-RU'),bd=breakdown(currentShiftId);
+ shiftArchives.push({id:currentShiftId,type:shiftType,openedAt:t0?new Date(t0).toLocaleString('ru-RU'):'',regCount:a.length,hostelTotal:sum(a),salesTotal:sum(b),expenseTotal:sum(c),refundTotal:sum(cn),total:sum(a)+sum(b),net:sum(a)+sum(b)-sum(c)-sum(cn),closedAt:closed,cashIn:bd.cashIn,clickIn:bd.clickIn,cashNet:bd.cashNet,clickNet:bd.clickNet,regs:a,salesList:b,expList:c,cancelList:cn});
+ const entry=shiftArchives[shiftArchives.length-1];
+ localStorage.setItem('gh_shift_archives',JSON.stringify(shiftArchives));
+ shiftType=type;localStorage.setItem('gh_shift_type',type);
+ currentShiftId='SHIFT-'+Date.now();localStorage.setItem('gh_current_shift',currentShiftId);
+ renderShiftBadge();renderShiftArchives();renderAdmin();renderRooms();renderExpenses();renderCancelList();renderRows();renderReport();
+ toast('✅ Смена жабылды. Жаңа '+shiftTypeLabel(type)+' смена ашылды');
+ setTimeout(()=>printShiftReport(entry,bd),150);
+}
+function exportCSV(){let head=['Чек №','1-клиент','2-клиент','Бөлме','Кирген ўақыты','Шығатуғын ўақыты','Сумма','Төлем түри','Жумысшы','Уақыт'];let lines=[head,...records.map(r=>[r.receiptNo||'',r.guest,r.guest2||'',r.room,r.in,r.out,r.amount,r.method,r.staff,r.created])];let csv='\ufeff'+lines.map(a=>a.map(x=>'"'+String(x??'').replace(/"/g,'""')+'"').join(';')).join('\n');let blob=new Blob([csv],{type:'text/csv;charset=utf-8'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='grand-hostel-esabat.csv';a.click();URL.revokeObjectURL(a.href)}
+function applyPaper(){
+ const w=settings.paper==='80'?80:58;let st=$('pageStyle');
+ if(!st){st=document.createElement('style');st.id='pageStyle';document.head.appendChild(st)}
+ st.textContent='@page{size:'+w+'mm auto;margin:0}';
+ document.documentElement.style.setProperty('--rw',(w-6)+'mm');
+ document.documentElement.style.setProperty('--rf',w===80?'10px':'9px');
+}
+function saveSettings(){settings={address:$('address').value,phone:$('hotelPhone').value,paper:$('paper').value,preview:$('previewChk').checked};localStorage.setItem('gh_settings',JSON.stringify(settings));applyPaper();alert('Баплаў сақланды')}
+function backup(){let b=new Blob([JSON.stringify({records,settings,products,sales,expenses,cancellations,shiftArchives,currentShiftId},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='grand-hostel-backup.json';a.click();URL.revokeObjectURL(a.href)}
+async function clearAll(){if(await uiPrompt('Өшириў ушын DELETE деп жазың')==='DELETE'){records=[];products=[];sales=[];expenses=[];cancellations=[];shiftArchives=[];localStorage.setItem('gh_shift_archives','[]');save();saveProducts();saveSales();saveExpenses();saveCancellations();renderRows();renderWater();alert('Мағлыўмат өширилди')}}
+function toggleFS(){
+ const d=document,e=d.documentElement;
+ if(!d.fullscreenElement&&!d.webkitFullscreenElement){const f=e.requestFullscreen||e.webkitRequestFullscreen;if(f)f.call(e);else alert('Бул браузерде толық экран жоқ. F11 басың.')}
+ else{(d.exitFullscreen||d.webkitExitFullscreen).call(d)}
+}
+document.addEventListener('fullscreenchange',()=>{$('fsBtn').textContent=document.fullscreenElement?'🗗':'⛶'});
+
+/* ---- регистрация формасының черновигі (электр өшсе жазғаны жоғалмайды) ---- */
+const DRAFT_IDS=['guest','guest2','passport','room','duration','amount','method','memo'];
+function saveDraft(){try{const d={};DRAFT_IDS.forEach(i=>d[i]=$(i).value);localStorage.setItem('gh_draft',JSON.stringify(d))}catch(e){}}
+function restoreDraft(){try{const d=JSON.parse(localStorage.getItem('gh_draft')||'null');if(!d)return;let any=false;DRAFT_IDS.forEach(i=>{if(d[i]){$(i).value=d[i];if(i!=='duration')any=true}});calcCheckout();if(any)$('draftNote').style.display='block'}catch(e){}}
+function clearDraft(){localStorage.removeItem('gh_draft');if($('draftNote'))$('draftNote').style.display='none'}
+$('bookingForm').addEventListener('input',saveDraft);$('bookingForm').addEventListener('change',saveDraft);
+$('bookingForm').addEventListener('reset',()=>setTimeout(clearDraft,0));
+restoreDraft();
+document.addEventListener('keydown',e=>{
+ if(e.key!=='Enter'||e.isComposing)return;
+ const t=e.target;if(!t||!/^(INPUT|SELECT)$/.test(t.tagName))return;
+ const box=t.closest('#bookingForm,#water .card,#expense .card,#cancel .card');if(!box)return;
+ e.preventDefault();
+ if(t.id==='cancelNo'){doCancel();return}
+ if(t.id==='cancelReason'){doCancel();return}
+ const f=[...box.querySelectorAll('input,select,textarea')].filter(x=>!x.readOnly&&!x.disabled&&x.type!=='hidden'&&x.offsetParent!==null);
+ const i=f.indexOf(t);
+ if(i>=0&&i<f.length-1){const n=f[i+1];n.focus();if(/^(text|number|tel|search)$/.test(n.type||''))try{n.select()}catch(_){}return}
+ if(box.id==='bookingForm'){box.requestSubmit()}
+ else{const b=box.querySelector('button.primary')||box.querySelector('button');if(b)b.click()}
+});
+$('cancelNo').addEventListener('input',previewReceipt);$('cancelShift').addEventListener('change',previewReceipt);
+function fmtT(v){const d=new Date(v);if(isNaN(d))return '';const hm=d.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});return d.toDateString()===new Date().toDateString()?hm:d.toLocaleDateString('ru-RU',{day:'2-digit',month:'2-digit'})+' '+hm}
+function leftText(out){const m=Math.max(0,Math.round((new Date(out)-Date.now())/60000)),h=Math.floor(m/60),mm=m%60;return h?(h+' саат'+(mm?' '+mm+' мин':'')):mm+' мин'}
+const __fr=fillReceipt;fillReceipt=function(r){__fr(r);$('rG2Row').style.display=r.guest2?'':'none';
+ $('rIn').textContent=fmtT(r.in);$('rOut').textContent=fmtT(r.out);$('rLeft').textContent=leftText(r.out);
+ const m=(r.memo||'').replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF\uFE0F]/gu,'').trim();
+ $('rMemo').textContent=m;$('rMemoRow').style.display=m?'block':'none'};
+const __fs=fillSaleReceipt;fillSaleReceipt=function(x){__fs(x);$('rMemoRow').style.display='none'};
+const __fc=fillCancelReceipt;fillCancelReceipt=function(c){__fc(c);$('rMemoRow').style.display='none'};
+renderShiftBadge();renderRooms();
+function tickClock(){const d=new Date();$('clockTime').textContent=d.toLocaleTimeString('ru-RU',{hour12:false});$('clockDate').textContent=d.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+tickClock();setInterval(tickClock,1000);
+renderRooms();$('address').value=settings.address||'';$('hotelPhone').value=settings.phone||'';$('paper').value=settings.paper||'58';$('previewChk').checked=!!settings.preview;applyPaper();
+</script>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script>
+(function(){
+const login=_ovl('<h2>GRAND HOSTEL</h2><input id="lEm" type="email" placeholder="Email" autocomplete="username"><input id="lPw" type="password" placeholder="Пароль" autocomplete="current-password"><div class="actions"><button id="lGo">КИРИЎ</button></div><p class="note" id="lErr"></p>');
+login.style.background='#070d1a';
+const say=t=>{$('lErr').textContent=t;login.style.display='flex'};
+if(!window.firebase){say('Интернет жоқ: Firebase жүкленбеди. Бетти жаңалаң.');return}
+firebase.initializeApp({apiKey:"AIzaSyAdwl5ypoj42XtgFpZEeBk6cDAwIjA2ri0",authDomain:"grand-hostel-14259.firebaseapp.com",projectId:"grand-hostel-14259",appId:"1:599758463899:web:1369501a8d6f4aa65a773e",databaseURL:"https://grand-hostel-14259-default-rtdb.europe-west1.firebasedatabase.app"});
+const auth=firebase.auth(),root=()=>firebase.database().ref('gh');
+const LISTS=['gh_records','gh_products','gh_sales','gh_expenses','gh_shift_archives','gh_cancellations'];
+const ONE=['gh_current_shift','gh_shift_type','gh_settings'];
+const raw=Storage.prototype.setItem;
+let remote={},ready=false;
+let pending=JSON.parse(localStorage.getItem('gh_pending')||'{}');
+const keep=()=>raw.call(localStorage,'gh_pending',JSON.stringify(pending));
+function send(path,val){
+ pending[path]=val;keep();
+ root().child(path).set(val).then(()=>{if(pending[path]===val){delete pending[path];keep()}}).catch(e=>alert('Firebase-ке сақланбады: '+e.message));
+}
+function push(k,v){
+ if(ONE.includes(k)){if(remote[k]!==v){remote[k]=v;send(k,v)}return}
+ const old=remote[k]||{},next={};
+ JSON.parse(v).forEach(x=>next[x.id]=JSON.stringify(x));
+ for(const id in next)if(old[id]!==next[id])send(k+'/'+id,next[id]);
+ for(const id in old)if(!(id in next))send(k+'/'+id,null);
+ remote[k]=next;
+}
+Storage.prototype.setItem=function(k,v){raw.call(this,k,v);if(ready&&this===localStorage&&(LISTS.includes(k)||ONE.includes(k)))push(k,String(v))};
+function apply(data){
+ remote=data;
+ const list=k=>Object.keys(data[k]||{}).sort().map(i=>JSON.parse(data[k][i]));
+ LISTS.forEach(k=>raw.call(localStorage,k,JSON.stringify(list(k))));
+ ONE.forEach(k=>{if(data[k]!=null)raw.call(localStorage,k,data[k])});
+ records=list('gh_records');products=list('gh_products');sales=list('gh_sales');expenses=list('gh_expenses');shiftArchives=list('gh_shift_archives');cancellations=list('gh_cancellations');
+ currentShiftId=localStorage.getItem('gh_current_shift');shiftType=localStorage.getItem('gh_shift_type');
+ settings=JSON.parse(localStorage.getItem('gh_settings')||'{}');applyPaper();
+ if(!document.activeElement||!['address','hotelPhone'].includes(document.activeElement.id)){$('address').value=settings.address||'';$('hotelPhone').value=settings.phone||'';$('paper').value=settings.paper||'58'}
+ const p=$('saleProduct').value;
+ renderShiftBadge();renderRooms();renderRows();renderWater();renderExpenses();renderCancelList();renderReport();renderAdmin();
+ $('saleProduct').value=p;
+}
+async function start(){
+ for(const path in pending)send(path,pending[path]);
+ const data=(await root().get()).val()||{};
+ if(!localStorage.getItem('gh_synced')){
+  // first sync on this device: keep a copy, then merge local data into the database
+  const copy={};[...LISTS,...ONE].forEach(k=>copy[k]=localStorage.getItem(k));
+  raw.call(localStorage,'gh_before_firebase',JSON.stringify(copy));
+  for(const k of LISTS){data[k]=data[k]||{};for(const x of JSON.parse(copy[k]||'[]'))if(!data[k][x.id]){data[k][x.id]=JSON.stringify(x);send(k+'/'+x.id,data[k][x.id])}}
+  raw.call(localStorage,'gh_synced','1');
+ }
+ ONE.forEach(k=>{const v=localStorage.getItem(k);if(data[k]==null&&v!=null){data[k]=v;send(k,v)}});
+ apply(data);ready=true;login.style.display='none';
+ root().on('value',s=>apply(s.val()||{}),e=>say(e.message));
+}
+$('lGo').onclick=()=>{$('lErr').textContent='...';auth.signInWithEmailAndPassword($('lEm').value.trim(),$('lPw').value).catch(e=>say('Кириў болмады: '+e.code))};
+$('lPw').onkeydown=e=>{if(e.key==='Enter')$('lGo').click()};
+const out=document.createElement('button');out.className='tab';out.textContent='Шығыў';
+out.onclick=()=>auth.signOut().then(()=>location.reload());
+document.querySelector('.tabs').appendChild(out);
+auth.onAuthStateChanged(u=>{if(!u)return;adminUnlocked=u.email.startsWith('admin@');start().catch(e=>say('База ашылмады: '+e.message+' (Rules тексериң)'))});
+})();
+</script>
+</body></html>
